@@ -241,6 +241,13 @@ export const mockData = {
           "url": "https://dash.domain.digitalplat.org/dashboard",
           "description": "免费域名注册XP",
           "icon": "https://www.faviconextractor.com/favicon/dash.domain.digitalplat.org"
+        },
+        {
+          "id": "site-1795490204798-1",
+          "name": "windows镜像",
+          "url": "https://next.itellyou.cn/",
+          "description": "windows镜像下载",
+          "icon": ""
         }
       ]
     },
