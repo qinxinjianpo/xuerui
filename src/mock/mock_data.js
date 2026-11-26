@@ -127,6 +127,13 @@ export const mockData = {
           "url": "https://www.switchyx.com",
           "description": "",
           "icon": "/sitelogo/www.switchyx.com.ico"
+        },
+        {
+          "id": "site-1795668979191-1",
+          "name": "机地游戏",
+          "url": "https://www.jidiyouxi.com/",
+          "description": "",
+          "icon": ""
         }
       ]
     },
