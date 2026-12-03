@@ -322,13 +322,6 @@ export const mockData = {
           "icon": ""
         },
         {
-          "id": "site-1775380616292",
-          "name": "WPS学堂",
-          "url": "https://www.wps.cn/learning/",
-          "description": "学习WPS相关技巧。",
-          "icon": "https://www.faviconextractor.com/favicon/www.wps.cn"
-        },
-        {
           "id": "site-1775380279730",
           "name": "图片压缩",
           "url": "https://zh.recompressor.com/",
@@ -343,25 +336,11 @@ export const mockData = {
           "icon": "https://www.faviconextractor.com/favicon/convertio.co"
         },
         {
-          "id": "site-1775382817992",
-          "name": "Glyphy！",
-          "url": "https://glyphy.io/",
-          "description": "快速复制各类特殊字符、字体、表情。",
-          "icon": "https://www.faviconextractor.com/favicon/glyphy.io"
-        },
-        {
           "id": "site-1780752058903",
           "name": "在线工具箱",
           "url": "https://www.convry.com/",
           "description": "全面的在线工具",
           "icon": "https://www.faviconextractor.com/favicon/www.convry.com"
-        },
-        {
-          "id": "site-1780752121336",
-          "name": "PDFCraft",
-          "url": "https://pdfcraft.devtoolcafe.com/zh/",
-          "description": "专业的在线PDF工具",
-          "icon": "https://www.faviconextractor.com/favicon/pdfcraft.devtoolcafe.com"
         }
       ]
     },
@@ -394,7 +373,7 @@ export const mockData = {
         },
         {
           "id": "site-1795839731247-1",
-          "name": "必应壁纸",
+          "name": "Bing壁纸",
           "url": "https://bing.wdbyte.com/",
           "description": "",
           "icon": ""
