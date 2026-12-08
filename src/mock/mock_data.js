@@ -41,6 +41,13 @@ export const mockData = {
           "url": "https://weread.qq.com/",
           "description": "",
           "icon": "/sitelogo/weread.qq.com.ico"
+        },
+        {
+          "id": "site-1796690195511-3",
+          "name": "z-library发布页",
+          "url": "https://zlib.wwwnav.com/",
+          "description": "聚合发布页",
+          "icon": ""
         }
       ]
     },
@@ -73,17 +80,18 @@ export const mockData = {
       "order": 3,
       "sites": [
         {
-          "id": "site-1775270711257",
-          "name": "alger music",
-          "url": "https://mc.alger.fun/",
-          "description": "绑定网易云的音乐软件。"
-        },
-        {
           "id": "site-1775270856187",
           "name": "熊猫WAV",
           "url": "https://xmwav.net/",
           "description": "熊猫无损音乐下载网。",
           "icon": "https://www.faviconextractor.com/favicon/xmwav.net"
+        },
+        {
+          "id": "site-1796690132504-2",
+          "name": "音乐磁场",
+          "url": "https://www.hifiii.com/",
+          "description": "需回复的音乐论坛",
+          "icon": ""
         },
         {
           "id": "site-1775271933367",
@@ -105,6 +113,12 @@ export const mockData = {
           "url": "https://music.imwzh.com/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/music.imwzh.com"
+        },
+        {
+          "id": "site-1775270711257",
+          "name": "alger music",
+          "url": "https://mc.alger.fun/",
+          "description": "绑定网易云的音乐软件。"
         }
       ]
     },
@@ -149,6 +163,13 @@ export const mockData = {
           "url": "https://miosou.cc/",
           "description": "秒搜鸭网盘资源搜索平台",
           "icon": "https://www.faviconextractor.com/favicon/miosou.cc"
+        },
+        {
+          "id": "site-1796690101047-1",
+          "name": "下歌吧",
+          "url": "https://so.liumingye.cn/",
+          "description": "网盘资源搜索",
+          "icon": ""
         },
         {
           "id": "site-1775387374717",
