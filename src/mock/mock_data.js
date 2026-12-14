@@ -139,14 +139,21 @@ export const mockData = {
           "id": "site-1789023848992",
           "name": "switch游戏",
           "url": "https://www.switchyx.com",
-          "description": "",
+          "description": "每日限下载5次",
           "icon": "/sitelogo/www.switchyx.com.ico"
+        },
+        {
+          "id": "site-1797230834683-1",
+          "name": "NS游戏仓库",
+          "url": "ns.nsyxck.com",
+          "description": "ns游戏下载",
+          "icon": ""
         },
         {
           "id": "site-1795668979191-1",
           "name": "机地游戏",
           "url": "https://www.jidiyouxi.com/",
-          "description": "",
+          "description": "迅雷游戏助手",
           "icon": ""
         }
       ]
